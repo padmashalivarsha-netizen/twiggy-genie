@@ -10,7 +10,7 @@ langchain-core
 langchain-community
 langchain-groq
 langgraph
-mcp
+mcp<2
 reportlab
 pillow
 
