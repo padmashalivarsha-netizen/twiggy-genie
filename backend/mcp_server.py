@@ -1,4 +1,4 @@
-
+import os
 from datetime import datetime, timedelta, timezone
 
 from mcp.server.fastmcp import FastMCP
@@ -719,5 +719,7 @@ def cancel_order(
 # SERVER ENTRY POINT
 # --------------------------------------------------
 
-if __name__ == "__main__":
-    mcp.run()
+# --------------------------------------------------
+# SERVER ENTRY POINT
+# --------------------------------------------------
+app = mcp.streamable_http_app()
