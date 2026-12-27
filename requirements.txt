@@ -13,3 +13,5 @@ langgraph
 mcp
 reportlab
 pillow
+
+psycopg[binary]
