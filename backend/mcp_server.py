@@ -2,6 +2,7 @@ import os
 from datetime import datetime, timedelta, timezone
 
 from mcp.server.fastmcp import FastMCP
+from mcp.server.transport_security import TransportSecuritySettings
 from sqlalchemy.orm import Session
 
 from backend.database import SessionLocal
@@ -14,8 +15,15 @@ from backend.models import (
     OrderItem,
 )
 
-mcp = FastMCP("Twiggy Genie")
-
+mcp = FastMCP(
+    "Twiggy Genie",
+    transport_security=TransportSecuritySettings(
+        allowed_hosts=[
+            "twiggy-genie-mcp-67bo.onrender.com",
+            "twiggy-genie-mcp-67bo.onrender.com:*",
+        ]
+    ),
+)
 CONFIRMATION_MINUTES = 10
 HIGH_VALUE_LIMIT = 2000
 CANCELLATION_MINUTES = 5
