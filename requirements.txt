@@ -15,3 +15,5 @@ reportlab
 pillow
 
 psycopg[binary]
+
+langchain-mcp-adapters
