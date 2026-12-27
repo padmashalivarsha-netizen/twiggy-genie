@@ -24,7 +24,7 @@ GROQ_MODEL = os.getenv(
     "llama-3.3-70b-versatile"
 )
 
-MCP_SERVER_URL = "http://127.0.0.1:8000/mcp"
+MCP_SERVER_URL = "https://twiggy-genie-mcp-67bo.onrender.com/mcp"
 
 
 # --------------------------------------------------
